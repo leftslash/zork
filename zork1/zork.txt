@@ -1,0 +1,28 @@
+>l
+Reservoir South
+You are in a long room on the south shore of a large lake, far too deep and wide for crossing.
+There is a path along the stream to the east or west, a steep pathway climbing southwest along the
+edge of a chasm, and a path leading into a canyon to the southeast.
+
+>i
+You are carrying:
+  A leaflet
+  A nasty knife
+  A rope
+  A brass lantern (providing light)
+  A sword
+  A clove of garlic
+  A lunch
+  A glass bottle
+  The glass bottle contains:
+    A quantity of water
+
+>diagnose
+You are in perfect health.
+You can be killed by a serious wound.
+
+>score
+Your score is 40 (total of 350 points), in 119 moves.
+This gives you the rank of Amateur Adventurer.
+
+>

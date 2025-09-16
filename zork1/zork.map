@@ -1,0 +1,80 @@
+
+
+
+
+
+
+
+
+                                   ---------
+                                   |       |
+                                   | Attic |
+                                   |       |
+                               | | ---------
+                               | |  / / 
+                               | | / /
+                                  / /
+    ----------             -----------
+    |        |  Start ==>  |         \
+____| Living |_____________|  House  |  _____
+____|  Room  |_____________|         |  _____
+    |        |             |         |
+    ----------             -----------
+        | |                   | |
+        | |                   | |
+        | |                   | |
+        | |  ---------
+        | |  |       |
+        | |  | Troll |______
+        | |  | Room  |______
+        | |  |       |
+        | |  ---------
+        | |  ||               
+        | |  ||               
+  \ \ -----------
+   \ \|         |
+    \ | Cellar  |
+     \|         |
+      |         |
+      ----------    ||
+            \ \     ||
+             \ \____||_________
+              \ 
+---------------------------------
+
+           Chasm
+
+
+
+
+Outside House is mailbox with leaflet, path leads north, path leads east, window on east side
+Inside House is sack w/ lunch & garlic.  Stairs lead to Dark Place, chimney leads down, passage leads west.
+Attic is dark but lantern lights it up.  Knife and rope are here.
+Living Room has wooden door to west, elvish sword, trophy case, lantern, trap door under rug
+Elvbish Sword glows blue in the Cellar
+
+
+
+
+
+Helpful commands
+===============
+i inventory
+l look
+examine
+save
+restore
+score
+diagnose
+climb
+enter
+get
+get all
+throw x at y
+open
+read
+drop
+put
+turn
+move
+attack
